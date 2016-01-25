@@ -1,8 +1,8 @@
 # Welcome #
-Welcome to the JHelioviewer handbook! We hope you enjoy using JHelioviewer and very much welcome any feedback. This handbook will guide you through the usage of JHelioviewer to browse solar image data from SOHO and SDO. If there are any problems please look at the [[FAQ|Common-issues]] or [file a bug report](https://github.com/Helioviewer-Project/JHelioviewer/issues).
+Welcome to the JHelioviewer handbook! We hope you enjoy using JHelioviewer and very much welcome any feedback. This handbook will guide you through the usage of JHelioviewer to browse solar image data from SOHO and SDO. If there are any problems please look at the [[FAQ|Common-issues]] or [send us a mail](support@jhelioviewer.org).
 
 # Launching JHelioviewer and System Requirements #
-JHelioviewer is written in Java and supports Windows, OS X and Linux (64-bit). You can download the latest version of JHelioviewer [http://www.jhelioviewer.org/download.html here]. You computer will need an OpenGL 2.1 compatible graphics card and current drivers.
+JHelioviewer is written in Java and supports Windows, OS X and Linux (64-bit). You can download the latest version of JHelioviewer [http://www.jhelioviewer.org/download.html here]. You computer will need an OpenGL 2.1 compatible graphics card with up-to-date drivers.
 
 ### Windows ###
 Double-click the .exe file  and follow the instructions on the screen.
@@ -16,6 +16,9 @@ Now you can start JHelioviewer like any other application on your computer and e
 
 ### Linux ###
 We offer prebuilt RPM and DEB packages which should run on most x86-64 Linux distros.
+
+### Updates ###
+If your computer is connected to the internet, JHelioviewer will periodically check for updates and will inform you if a new version is available.
 
 ## Basic usage ##
 ### Main user interface ###
@@ -69,10 +72,3 @@ JHelioviewer has a number of mouse and keyboard shortcuts to speed up your brows
 * Apply filters like color tables and sharpening to movies in real-time
 * Export movies in various formats
 * Track features of the Sun by compensating the differential solar rotation
-
-## Further topics ##
-### Updates ###
-If your computer is connected to the Internet, JHelioviewer will periodically check for updates and will inform you if a new version is available.
-
-## Additional support ##
-In addition to this user guide, we are happy to answer your questions per mail. Send your inquiries to support@jhelioviewer.org.
