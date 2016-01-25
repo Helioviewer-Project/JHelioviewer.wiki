@@ -1,26 +1,25 @@
 Welcome to the JHelioviewer handbook! We hope you enjoy using JHelioviewer and very much welcome any feedback. This handbook will guide you through the usage of JHelioviewer to browse solar image data from SOHO and SDO. If there are any problems please look at the [[FAQ|Common-issues]] or [send us a mail](support@jhelioviewer.org).
 
-# Installing JHelioviewer #
+# Installing JHelioviewer
 JHelioviewer is written in Java and supports Windows (64 bit), OS X and Linux (64 bit). You can download the latest version of JHelioviewer [http://www.jhelioviewer.org/download.html here]. You computer will need an OpenGL 2.1 compatible graphics card with up-to-date drivers.
 
-### Windows ###
+## Windows
 Double-click the .exe file and follow the instructions on the screen.
 
-### OS X ###
+## OS X
 We offer a OS X application bundle as a disk image. Simply drag the JHelioviewer icon into the Applications folder:
 
 [[Image:Mac_OS_Install.png]]
 
 Now you can start JHelioviewer like any other application on your computer and e.g. drag the icon into the Dock.
 
-### Linux ###
+## Linux
 We offer prebuilt RPM and DEB packages which should run on most x86-64 Linux distros.
 
-### Updates ###
+## Updates
 If your computer is connected to the internet, JHelioviewer will periodically check for updates and will inform you if a new version is available.
 
-## Basic usage ##
-### Main user interface ###
+# Usage
 This screenshot illustrates the main user interface elements of JHelioviewer:
 
 [[Image: JHV 2.1 screenshot_w900.jpg]]
@@ -35,7 +34,7 @@ This screenshot illustrates the main user interface elements of JHelioviewer:
 * '''Main window''' - Main display panel
 * '''Event Marker''' - Displays information about solar events, e.g. coronal holes, upon clicking
 
-### Mouse and Keyboard Shortcuts in JHelioviewer ###
+## Mouse and keyboard shortcuts
 
 JHelioviewer has a number of mouse and keyboard shortcuts to speed up your browsing.  You can see a list of shortcuts on JHelioviewer at any time by pressing the F1 key.
 
@@ -65,7 +64,7 @@ JHelioviewer has a number of mouse and keyboard shortcuts to speed up your brows
 
 <br>
 
-### Cool things to do with JHelioviewer ###
+## Cool things to do with JHelioviewer
 * Browse more than 14 years worth of [SOHO data](http://sohowww.nascom.nasa.gov/) as well as the latest high-resolution images from SDO/AIA.
 * Create your own movies of the Sun
 * Apply filters like color tables and sharpening to movies in real-time
