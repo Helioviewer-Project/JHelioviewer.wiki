@@ -1,4 +1,4 @@
-Welcome to the JHelioviewer handbook! We hope you enjoy using JHelioviewer and very much welcome any feedback. This handbook will guide you through the usage of JHelioviewer to browse solar image data from SOHO and SDO. If there are any problems please look at the [[FAQ|Common-issues]] or [send us a mail](support@jhelioviewer.org).
+Welcome to the JHelioviewer handbook! We hope you enjoy using JHelioviewer and very much welcome any feedback. This handbook will guide you through the usage of JHelioviewer to browse solar image data from SOHO and SDO. If there are any problems please look at the [[FAQ|Common-issues]] or [send us a mail](mailto:support@jhelioviewer.org).
 
 # Installing JHelioviewer
 JHelioviewer is written in Java and supports Windows (64 bit), OS X and Linux (64 bit). You can download the latest version of JHelioviewer [http://www.jhelioviewer.org/download.html here]. You computer will need an OpenGL 2.1 compatible graphics card with up-to-date drivers. If your computer is connected to the internet, JHelioviewer will periodically check for updates and will inform you if a new version is available.
