@@ -11,7 +11,7 @@ This one is a problem on our side! The server hosting the images at NASA can be 
 
 ## "intel_do_flush_locked failed: No such file or directory."
 
-This can occur under Linux with some combinations of distros and the i915 driver, sometimes hybrid GPU configurations are involved. You can try this workaround (Thanks to Brian Swan for the suggestion):
+This is a [known bug](https://bugs.freedesktop.org/show_bug.cgi?id=41736#c7) in the Intel GPU Linux driver. You can try this workaround (Thanks to Brian Swan for the suggestion):
 
 	export LIBGL_ALWAYS_SOFTWARE=1
 	export LIBGL_DRI3_DISABLE=1
