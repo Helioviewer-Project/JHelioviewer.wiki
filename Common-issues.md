@@ -20,4 +20,4 @@ This is a [known bug](https://bugs.freedesktop.org/show_bug.cgi?id=41736) in the
 ## java.net.SocketTimeoutException: Read timed out
 ## java.io.IOException: Invalid status code returned (500) Internal Server Error
 
-These problems often occur when using the newest 3.0 version. It's something that we have to fix on our end. You can follow our progress here: https://github.com/Helioviewer-Project/api/issues/7
+These problems often occur when using the newest 3.0 version. It's something that we have to fix on our end. You can follow our progress here: https://github.com/Helioviewer-Project/api/issues/11
